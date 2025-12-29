@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- PREMIUM NAVBAR -->
+<nav class="premium-navbar">
+    <a href="#hero">Home</a>
+    <a href="#journey">Journey</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#gift">Gift</a>
+    <a href="#letter">Letter</a>
+    <a href="#surprise">Surprise</a>
+    <a href="#secret">Secret</a>
+</nav>
+
+    <div id="loader">
+    <div class="loader-heart">❤️</div>
+    <p class="loader-text">Made with love…</p>
+</div>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <h1 id="typed-text"></h1>
+        <p class="subtitle">A little journey of us…</p>
+        <button id="musicBtn">🎧 Play Our Song</button>
+
+<audio id="bgMusic">
+    <source src="c:\Users\Dell\Downloads\Kaise Hua From Kabir Singh-128kbps.mp3" type="audio/mpeg">
+</audio>
+
+        <div class="scroll-down">↓</div>
+    </section>
+
+    <!-- TIMELINE -->
+<div class="premium-section">
+    <h2 class="premium-title">Our Journey 💗</h2>
+    <div class="premium-divider"></div>
+
+    <section id="journey" class="timeline">
+
+        <div class="block fade">
+            <h2>✨ The Day You Entered My Life</h2>
+            <p>Everything felt soft, calm, and different. You didn’t even know how much impact you had on me that day.</p>
+        </div>
+
+        <div class="block fade">
+            <h2>💗 The Moment I Felt Something</h2>
+            <p>Somewhere between our talks, your smile and your energy… I just knew you were going to mean more to me.</p>
+        </div>
+
+        <div class="block fade">
+            <h2>🌙 Memories That Stayed</h2>
+            <p>The late-night laughs, the comfort, the small things… all of it still warms my heart.</p>
+        </div>
+
+        <div class="block fade">
+            <h2>💞 Things I Love About You</h2>
+            <p>Your softness, your chaos, your presence, your honesty — everything.</p>
+        </div>
+
+        <div class="block fade">
+            <h2>🌸 Why You Mean So Much</h2>
+            <p>You made my world feel lighter. You made me feel chosen, seen, safe… loved.</p>
+        </div>
+
+    </section>
+</div>
+
+<!-- PREMIUM POLAROID GALLERY SECTION -->
+<div id="gallery" class="premium-section">
+    <h2 class="premium-title">Our Little Moments 📸</h2>
+    <div class="premium-divider"></div>
+
+    <section id="gift" class="gallery-section">
+
+        <div class="polaroid-gallery">
+
+            <div class="polaroid">
+                <img src="c:\Users\Dell\Downloads\smile.jpeg" alt="Memory 1">
+                <p>My favourite smile</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="c:\Users\Dell\Downloads\cute.jpeg" alt="Memory 2">
+                <p>You being cute</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="c:\Users\Dell\Downloads\the best moment.jpeg" alt="Memory 3">
+                <p>This moment >>> ❤️</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="c:\Users\Dell\Downloads\holding hands.jpeg" alt="Memory 4">
+                <p>Our Holding Hands</p>
+            </div>
+
+        </div>
+
+    </section>
+</div>
+    <!-- PREMIUM GIFT BOX SECTION -->
+<div id="gift" class="premium-section">
+    <h2 class="premium-title">A Little Gift For You 🎁</h2>
+    <div class="premium-divider"></div>
+
+    <div class="gift-container">
+        <img src="c:\Users\Dell\Downloads\gift box.png" class="gift-box" onclick="openGiftBox()">
+
+<div  id="letter" class="premium-section">
+    <h2 class="premium-title">A Letter For You 💌</h2>
+    <div class="premium-divider"></div>
+
+    <div class="envelope-wrapper">
+          <div class="envelope" onclick="openPremiumLetter()">
+            💌
+        </div>
+
+        <div id="premium-letter" class="premium-letter">
+        <img src="c:\Users\Dell\Downloads\bow.png" class="floral-frame">
+            <p id="typed-letter"></p>
+
+            <!-- Music -->
+            <audio id="letterMusic">
+                <source src="c:\Users\Dell\Downloads\I Wanna Be Yours_64.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</div>
+        
+        <!-- POP-OUT SURPRISE -->
+        <div id="gift-popup" class="gift-popup">
+            <h3>You unlocked a special surprise 💗</h3>
+            <p>My heart chooses you… every single time ❤️</p>
+        </div>
+    </div>
+</div>
+
+    <!-- PREMIUM SURPRISE SECTION -->
+<div id="surprise" class="premium-section">
+    <h2 class="premium-title">Your Special Surprise 🎀</h2>
+    <div class="premium-divider"></div>
+
+    <p class="premium-text">Something made with love, just for you…</p>
+
+    <a href="surprise.html" class="surprise-link">Open Surprise 🎁</a>
+</div>
+
+<!-- PREMIUM SECRET PAGE SECTION -->
+<div id="secret" class="premium-section">
+    <h2 class="premium-title">A Secret Only For You 🔐</h2>
+    <div class="premium-divider"></div>
+
+    <p class="premium-text">This part of my heart is hidden for you…</p>
+
+    <a href="lock.html" class="surprise-link">Unlock Secret ❤️</a>
+</div>
+
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+        <div class="popup-box">
+            <h3>Dear Love, 💌</h3>
+            <p>
+                Thank you for being who you are.  
+                Thank you for entering my life.  
+                Thank you for making everything softer.  
+                I wish for many more birthdays with you — with us.  
+                <br><br>
+                Happy Birthday, my heart. ❤️
+            </p>
+            <button id="closePopup">Close</button>
+        </div>
+    </div>
+
+    <div id="falling-hearts"></div>
+    <div id="floating-words"></div>
+    <div id="cursor-glitter"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

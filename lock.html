@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enter Password ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-family: Poppins, sans-serif;
+        background: linear-gradient(135deg, #ffd6e8, #e6d6ff);
+        color: #4a3b54;
+        text-align: center;
+    }
+
+    input {
+        padding: 12px 18px;
+        border: none;
+        border-radius: 25px;
+        outline: none;
+        font-size: 1rem;
+        margin-bottom: 15px;
+        box-shadow: 0px 5px 15px rgba(181, 108, 255, 0.3);
+    }
+
+    button {
+        padding: 10px 25px;
+        background: #b56cff;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1rem;
+        box-shadow: 0 8px 20px rgba(181,108,255,0.3);
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+
+    .error {
+        margin-top: 10px;
+        color: red;
+        font-size: 0.9rem;
+    }
+
+    /* Confetti */
+    .confetti {
+        position: fixed;
+        top: -10px;
+        width: 10px;
+        height: 15px;
+        opacity: 0.9;
+        animation: fallConfetti linear forwards;
+        z-index: 9999;
+    }
+
+    @keyframes fallConfetti {
+        to {
+            transform: translateY(110vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <h2>This page is only for you ❤️</h2>
+    <p>Enter the secret password</p>
+
+    <input type="password" id="pass" placeholder="Enter password...">
+    <button onclick="checkPassword()">Open</button>
+
+    <p class="error" id="errorMsg"></p>
+
+<script>
+    function checkPassword() {
+        let input = document.getElementById("pass").value;
+
+        // CHANGE THIS PASSWORD
+        let realPassword = "loveyou";
+
+        if (input === realPassword) {
+
+            // CONFETTI BURST
+            for (let i = 0; i < 80; i++) {
+                createConfetti();
+            }
+
+            setTimeout(() => {
+                window.location.href = "secret.html";
+            }, 800);
+
+        } else {
+            document.getElementById("errorMsg").innerHTML = "Wrong password, love 😭";
+        }
+    }
+
+    function createConfetti() {
+        const confetti = document.createElement("div");
+        confetti.classList.add("confetti");
+
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.backgroundColor = randomColor();
+        confetti.style.animationDuration = (1 + Math.random() * 2) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 2500);
+    }
+
+    function randomColor() {
+        const colors = ["#ff7eb9", "#ff65a3", "#7afcff", "#feff9c", "#fff740"];
+        return colors[Math.floor(Math.random() * colors.length)];
+    }
+</script>
+
+</body>
+</html>
